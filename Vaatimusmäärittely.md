@@ -15,9 +15,19 @@
 * [Lähteet](#Lähteet)
 
 ## Johdatus
-
+Tarkoituksena on suunnitella tilaajalle ohjelmisto, joka helpottaa opiskelijan opinnäytetyön arviointia.
 ### Palvelukuvaus
-
+Palvelu on helppokäyttöinen arviointi-ohjelma. Ohjelmaa käyttää jokainen arviointiin osallistuva osapuoli omalla vuorollaan. Olettaen, että ohjelmaa voidaan käyttää nettiselaimen kautta, kaikkien arviointiin osallistuvien tulee tunnistautua sivulla turvallisuussyistä. Opiskelija lähettää opinnäytetyönsä ohjelmaan ja lopulta antaa arvioijilleen tarvittavan linkin arviointisivulle. Arviointiprosessin eteneminen:
+1) Opiskelija palauttaa sivulle päättötyöehdotuksensa.
+2) Päättötyöehdotus ohjataan KV-vastaavalle.
+3) KV-vastaava joko hyväksyy tai hylkää ehdotuksen
+4) KV-vastaava ohjaa ehdotuksen 1. päättötyöohjaajalle
+5) Opiskelija sekä 1. päättötyöohjaaja saavat ilmoituksen asiasta sähköposteihinsa ja 1. ohjaaja auttaa opiskelijaa tekemään uusia, parempia versioita päättötyöstään
+6) 1. ohjaaja ohjaa päättötyön viimeisimmän version 2. ohjaajalle
+7) Opiskelija sekä 2. päättötyöohjaaja saavat ilmoituksen sähköposteihinsa ja 2. ohjaaja auttaa opiskelijaa viimeistelemään lopputyönsä
+8) Opiskelija voi lopulta palauttaa päättötyönsä lopullisen version
+9) Arviointikone lähettää linkin sisältävän sähköpostin jokaiselle arvioijalle
+10) Kaikki vastaukset saatuaan arviointikone laittaa tulokset eteenpäin
 ### Vaatimusmäärittelytyön tilaaja
 
 ### Vaatimusmäärittelyn toimittaja
