@@ -28,7 +28,7 @@ Ossi Opiskelija
 * Ossi on 20-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
 
 Olli Ohjaaja
-*Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
+* Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
 
 ## Sidosryhmäkuva (Stakeholder map)
 ![Sidosryhmäkuva](https://github.com/K2177/Ohjelmistosuunnittelu/blob/master/Images/Untitled%20Diagram.png)
