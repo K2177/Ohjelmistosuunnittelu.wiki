@@ -15,7 +15,7 @@
 * [Lähteet](#Lähteet)
 
 ## Johdatus
-Tarkoituksena on suunnitella tilaajalle ohjelmisto, joka helpottaa opiskelijan opinnäytetyön arviointia.
+Tarkoituksena on suunnitella ohjelmisto, jolla opinnäytetyön arvioinnin voisi hoitaa sähköisesti.
 ### Palvelukuvaus
 Palvelu on helppokäyttöinen arviointi-ohjelma. Ohjelmaa käyttää jokainen arviointiin osallistuva osapuoli omalla vuorollaan tunnistautuen ensin turvallisuussyistä. Opiskelija lähettää opinnäytetyönsä ohjelmaan ja lopulta antaa arvioijilleen tarvittavan linkin arviointisivulle. Arviointiprosessin eteneminen:
 
