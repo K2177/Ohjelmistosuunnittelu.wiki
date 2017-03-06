@@ -23,21 +23,21 @@ Palvelu on helppokäyttöinen arviointi-ohjelma. Ohjelmaa käyttää jokainen ar
 
 2) Ehdotus ohjataan KV-vastaavalle.
 
-3) KV-vastaava hyväksyy tai hylkää ehdotuksen
+3) KV-vastaava hyväksyy tai hylkää ehdotuksen.
 
-4) KV-vastaava ohjaa ehdotuksen 1. opinnäytetyöohjaajalle
+4) KV-vastaava ohjaa ehdotuksen 1. opinnäytetyöohjaajalle.
 
-5) Opiskelija sekä 1. päättötyöohjaaja saavat ilmoituksen asiasta sähköposteihinsa ja 1. ohjaaja auttaa opiskelijaa tekemään uusia, parempia versioita päättötyöstään
+5) Opiskelija sekä 1. ohjaaja saavat ilmoituksen sähköposteihinsa ja ohjaaja auttaa opiskelijaa tekemään parannuksia.
 
 6) 1. ohjaaja ohjaa päättötyön viimeisimmän version 2. ohjaajalle
 
-7) Opiskelija sekä 2. päättötyöohjaaja saavat ilmoituksen sähköposteihinsa ja 2. ohjaaja auttaa opiskelijaa viimeistelemään lopputyönsä
+7) Opiskelija sekä 2. ohjaaja saavat ilmoituksen sähköposteihinsa ja 2. ohjaaja auttaa opiskelijaa viimeistelyssä
 
-8) Opiskelija voi lopulta palauttaa päättötyönsä lopullisen version
+8) Opiskelija palauttaa päättötyönsä lopullisen version
 
-9) Arviointikone lähettää linkin sisältävän sähköpostin jokaiselle arvioijalle
+9) Arviointikone lähettää linkin sähköpostilla jokaiselle arvioijalle
 
-10) Kaikki vastaukset saatuaan arviointikone laittaa tulokset eteenpäin
+10) Arviot saatuaan arviointikone laittaa tulokset eteenpäin
 
 ## Asiakastarina
 
