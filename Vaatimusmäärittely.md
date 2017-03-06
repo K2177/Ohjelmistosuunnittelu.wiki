@@ -17,12 +17,17 @@
 ## Johdatus
 ### Palvelukuvaus
 Tarkoituksena on suunnitella ohjelmisto, jolla opinnäytetyön arvioinnin voisi hoitaa sähköisesti.
+### Vaatimusmäärittelyn toimittaja
+Teo Häkkinen, K2177.
 
 ## Asiakastarina
-
-Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus saada arvioitua.
+Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus saada arvioitua. Opiskelija kirjautuu arviointisovellukseen ja palauttaa opinnäytetyönsä. Parin päivän kuluttua opiskelija saa sähköpostia, jossa todetaan työssä olevan hieman korjattavaa. Opiskelija kirjautuu jälleen sovellukseen ja tarkastaa palautetusta työstä arvostelijoiden jättämät kommentit. Kommenttien ja ehdotusten avulla opiskelija tekee tarvittavat muutokset/parannukset ja merkitsee työnsä muokatuksi. Myöhemmin opiskelija saa ilmoituksen työn arvioinnin valmistumisesta.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+Ossi Opiskelija
+* Ossi on 20-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
+Olli Ohjaaja
+*Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
 
 ## Sidosryhmäkuva (Stakeholder map)
 ![Sidosryhmäkuva](https://github.com/K2177/Ohjelmistosuunnittelu/blob/master/Images/Untitled%20Diagram.png)
