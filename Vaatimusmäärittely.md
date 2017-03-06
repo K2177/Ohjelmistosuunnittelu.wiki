@@ -26,6 +26,7 @@ Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus saada arvioit
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 Ossi Opiskelija
 * Ossi on 20-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
+
 Olli Ohjaaja
 *Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
 
