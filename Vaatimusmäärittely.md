@@ -17,15 +17,15 @@
 ## Johdatus
 Tarkoituksena on suunnitella tilaajalle ohjelmisto, joka helpottaa opiskelijan opinnäytetyön arviointia.
 ### Palvelukuvaus
-Palvelu on helppokäyttöinen arviointi-ohjelma. Ohjelmaa käyttää jokainen arviointiin osallistuva osapuoli omalla vuorollaan. Olettaen, että ohjelmaa voidaan käyttää nettiselaimen kautta, kaikkien arviointiin osallistuvien tulee tunnistautua sivulla turvallisuussyistä. Opiskelija lähettää opinnäytetyönsä ohjelmaan ja lopulta antaa arvioijilleen tarvittavan linkin arviointisivulle. Arviointiprosessin eteneminen:
+Palvelu on helppokäyttöinen arviointi-ohjelma. Ohjelmaa käyttää jokainen arviointiin osallistuva osapuoli omalla vuorollaan tunnistautuen ensin turvallisuussyistä. Opiskelija lähettää opinnäytetyönsä ohjelmaan ja lopulta antaa arvioijilleen tarvittavan linkin arviointisivulle. Arviointiprosessin eteneminen:
 
-1) Opiskelija palauttaa sivulle päättötyöehdotuksensa.
+1) Opiskelija lähettää sivulle opinnäytetyöehdotuksensa.
 
-2) Päättötyöehdotus ohjataan KV-vastaavalle.
+2) Ehdotus ohjataan KV-vastaavalle.
 
-3) KV-vastaava joko hyväksyy tai hylkää ehdotuksen
+3) KV-vastaava hyväksyy/hylkää ehdotuksen
 
-4) KV-vastaava ohjaa ehdotuksen 1. päättötyöohjaajalle
+4) KV-vastaava ohjaa ehdotuksen 1. opinnäytetyöohjaajalle
 
 5) Opiskelija sekä 1. päättötyöohjaaja saavat ilmoituksen asiasta sähköposteihinsa ja 1. ohjaaja auttaa opiskelijaa tekemään uusia, parempia versioita päättötyöstään
 
