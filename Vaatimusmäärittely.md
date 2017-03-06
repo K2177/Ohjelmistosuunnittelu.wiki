@@ -38,9 +38,6 @@ Palvelu on helppokäyttöinen arviointi-ohjelma. Ohjelmaa käyttää jokainen ar
 9) Arviointikone lähettää linkin sisältävän sähköpostin jokaiselle arvioijalle
 
 10) Kaikki vastaukset saatuaan arviointikone laittaa tulokset eteenpäin
-### Vaatimusmäärittelytyön tilaaja
-
-### Vaatimusmäärittelyn toimittaja
 
 ## Asiakastarina
 
