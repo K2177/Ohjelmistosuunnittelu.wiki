@@ -15,33 +15,12 @@
 * [Lähteet](#Lähteet)
 
 ## Johdatus
-Tarkoituksena on suunnitella ohjelmisto, jolla opinnäytetyön arvioinnin voisi hoitaa sähköisesti.
 ### Palvelukuvaus
-Palvelu on helppokäyttöinen arviointi-ohjelma. Ohjelmaa käyttää jokainen arviointiin osallistuva osapuoli omalla vuorollaan tunnistautuen ensin turvallisuussyistä. Opiskelija lähettää opinnäytetyönsä ohjelmaan ja lopulta antaa arvioijilleen tarvittavan linkin arviointisivulle. Arviointiprosessin eteneminen:
-
-1) Opiskelija lähettää sivulle opinnäytetyöehdotuksensa.
-
-2) Ehdotus ohjataan KV-vastaavalle.
-
-3) KV-vastaava hyväksyy tai hylkää ehdotuksen.
-
-4) KV-vastaava ohjaa ehdotuksen 1. opinnäytetyöohjaajalle.
-
-5) Opiskelija sekä 1. ohjaaja saavat ilmoituksen sähköposteihinsa ja ohjaaja auttaa opiskelijaa tekemään parannuksia.
-
-6) 1. ohjaaja ohjaa päättötyön viimeisimmän version 2. ohjaajalle
-
-7) Opiskelija sekä 2. ohjaaja saavat ilmoituksen sähköposteihinsa ja 2. ohjaaja auttaa opiskelijaa viimeistelyssä
-
-8) Opiskelija palauttaa päättötyönsä lopullisen version
-
-9) Arviointikone lähettää linkin sähköpostilla jokaiselle arvioijalle
-
-10) Arviot saatuaan arviointikone laittaa tulokset eteenpäin
+Tarkoituksena on suunnitella ohjelmisto, jolla opinnäytetyön arvioinnin voisi hoitaa sähköisesti.
 
 ## Asiakastarina
 
-Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus arvostella niin opiskelijan kuin muidenkin osapuolien taholta.
+Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus saada arvioitua.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
