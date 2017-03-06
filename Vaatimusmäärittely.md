@@ -23,7 +23,7 @@ Palvelu on helppokäyttöinen arviointi-ohjelma. Ohjelmaa käyttää jokainen ar
 
 2) Ehdotus ohjataan KV-vastaavalle.
 
-3) KV-vastaava hyväksyy/hylkää ehdotuksen
+3) KV-vastaava hyväksyy tai hylkää ehdotuksen
 
 4) KV-vastaava ohjaa ehdotuksen 1. opinnäytetyöohjaajalle
 
@@ -280,5 +280,3 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | - | -  | - | 
 | - | -  | - | 
 | - | -  | - | 
-
-
