@@ -5,7 +5,7 @@
 ### Ryhmä/segmentti:
 Asiakas
 
-### Välineet ja vehkeet:
+### Välineet:
 Koti täynnä elektroniikkaa. Työkalut löytyvät kaikkiin tarpeisiin.
 
 
@@ -16,7 +16,7 @@ Koti täynnä elektroniikkaa. Työkalut löytyvät kaikkiin tarpeisiin.
 ### Ryhmä/segmentti:
 Vertainen
 
-### Välineet ja vehkeet:
+### Välineet:
 Tietotekniikka hallussa. Kaikkea löytyy joka lähtöön.
 
 # Kimmo Koulutusvastaava
@@ -26,7 +26,7 @@ Tietotekniikka hallussa. Kaikkea löytyy joka lähtöön.
 ### Ryhmä/segmentti:
 Mahdollinen asiakas
 
-### Välineet ja vehkeet:
+### Välineet:
 Vapaa-ajalla käytettävissä kannettava tietokone ja älypuhelin. Töissä JAMKin resurssit.
 
 # Olli Opettaja
@@ -36,5 +36,5 @@ Vapaa-ajalla käytettävissä kannettava tietokone ja älypuhelin. Töissä JAMK
 ### Ryhmä/segmentti:
 Mahdollinen asiakas
 
-### Välineet ja vehkeet:
+### Välineet:
 Kotona pöytätietokone (PC) ja työpaikalla käytettävissä JAMKin kalusto.
