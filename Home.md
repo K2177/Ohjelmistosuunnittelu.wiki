@@ -1,7 +1,7 @@
 TTOS0100 Kurssin harjoitustyö HT0
 
 Tämä on harjoitustyön etusivu
-# Sähköisen opinnäytetyö arviointityökalu-palvelun vaatimusmäärittely
+# Opinnäytetyön arviointipalvelun vaatimusmäärittely
 ### Tiedot
 * Github: K2177
 * Versio 1.0
