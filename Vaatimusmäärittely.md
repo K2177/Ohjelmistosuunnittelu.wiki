@@ -1,6 +1,6 @@
 # Vaatimusmäärittely
 ## Sisällysluettelo
-* [Asiakastarina](#Asiakastarina)
+* [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#Sidosryhmät-ja-profiilikuvaukset)
 * [Sidosryhmäkuva](#Sidosryhmäkuva)
 * [Asiakaspolku](#Asiakaspolku)
