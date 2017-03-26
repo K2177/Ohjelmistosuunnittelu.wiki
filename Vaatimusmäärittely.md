@@ -4,7 +4,7 @@
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-ja-profiilikuvaukset)
 * [Sidosryhmäkuva](#sidosryhmäkuva)
 * [Asiakaspolku](#asiakaspolku)
-* [Yleinen käyttötapaus](#yleinen-käyttötapaus)
+* [Yleinen käyttötapaus](#yleiset-käyttötapaukset)
 * [Toiminnalliset vaatimukset](#toiminnalliset-vaatimukset)
 * [Ei-toiminnalliset vaatimukset](#ei-toiminnalliset-vaatimukset)
 * [Palvelu MockUp](#palvelu-mockup)
@@ -24,8 +24,8 @@ Teo Häkkinen, K2177.
 Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus saada arvioitua. Opiskelija kirjautuu arviointisovellukseen ja palauttaa opinnäytetyönsä. Parin päivän kuluttua opiskelija saa sähköpostia, jossa todetaan työssä olevan hieman korjattavaa. Opiskelija kirjautuu jälleen sovellukseen ja tarkastaa palautetusta työstä arvostelijoiden jättämät kommentit. Kommenttien ja ehdotusten avulla opiskelija tekee tarvittavat muutokset/parannukset ja merkitsee työnsä muokatuksi. Myöhemmin opiskelija saa ilmoituksen työn arvioinnin valmistumisesta.
 
 ## Sidosryhmät ja profiilikuvaukset
-Ossi Opiskelija
-* Ossi on 20-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
+Otto Opiskelija
+* Otto on 20-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
 
 Olli Ohjaaja
 * Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
