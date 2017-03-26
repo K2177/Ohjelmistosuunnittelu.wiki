@@ -20,6 +20,14 @@ Vertainen
 Tietotekniikka hallussa. Kaikkea löytyy joka lähtöön.
 
 # Kimmo Koulutusvastaava
+* Kimmo on 35-vuotias opettaja, joka on ottanut vastuulleen suuntautumislinjan, jonka opiskelijoita hän ohjaa opintojen päätökseen.
+* Arvo: Vaikuttaja, auktoriteetti
+
+### Ryhmä/segmentti:
+Mahdollinen asiakas
+
+### Välineet ja vehkeet:
+Vapaa-ajalla käytettävissä kannettava tietokone ja älypuhelin. Töissä JAMKin resurssit.
 
 # Olli Opettaja
 * Olli on 40-vuotias ohjelmoinnin opettaja jonka on määrä arvostella opiskelijan päättötyö.
