@@ -21,6 +21,7 @@ Tietotekniikka hallussa. Kaikkea löytyy joka lähtöön.
 
 
 # Kimmo Koulutusvastaava
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/Mr_Mackey_New.png)
 * Kimmo on 35-vuotias opettaja, joka on ottanut vastuulleen suuntautumislinjan, jonka opiskelijoita hän ohjaa opintojen päätökseen.
 * Arvo: Vaikuttaja, auktoriteetti
 
@@ -32,6 +33,7 @@ Vapaa-ajalla käytettävissä kannettava tietokone ja älypuhelin. Töissä JAMK
 
 
 # Olli Opettaja
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/Herbert_Garrison.png)
 * Olli on 40-vuotias ohjelmoinnin opettaja jonka on määrä arvostella opiskelijan päättötyö.
 * Arvo: Vaikuttaja
 
@@ -43,6 +45,7 @@ Kotona pöytätietokone (PC) ja työpaikalla käytettävissä JAMKin kalusto.
 
 
 # Hannu Hakkeri
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/Hacker-silhouette.jpg)
 * Ulkopuolinen, vihamielinen hakkeri, joka haluaa vain kaataa palveluita ja saada aikaan mahdollisimman paljon tuhoa.
 * Arvo: Uhka
 
