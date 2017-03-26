@@ -1,7 +1,5 @@
-#Vaatimusmäärittely
-
-##Sisällysluettelo
-
+# Vaatimusmäärittely
+## Sisällysluettelo
 * [Asiakastarina](#Asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#Sidosryhmät ja profiilikuvaukset)
 * [Sidosryhmäkuva](#Sidosryhmäkuva)
