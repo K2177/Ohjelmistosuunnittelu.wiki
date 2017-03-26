@@ -17,6 +17,8 @@
 ## Johdatus
 ### Palvelukuvaus
 Tarkoituksena on suunnitella ohjelmisto, jolla opinnäytetyön arvioinnin voisi hoitaa sähköisesti.
+### Vaatimusmäärittelyn tilaaja
+Kyberturvallisuuslinjan koulutusvastaava Karo Saharinen.
 ### Vaatimusmäärittelyn toimittaja
 Teo Häkkinen, K2177.
 
@@ -24,10 +26,13 @@ Teo Häkkinen, K2177.
 Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus saada arvioitua. Opiskelija kirjautuu arviointisovellukseen ja palauttaa opinnäytetyönsä. Parin päivän kuluttua opiskelija saa sähköpostia, jossa todetaan työssä olevan hieman korjattavaa. Opiskelija kirjautuu jälleen sovellukseen ja tarkastaa palautetusta työstä arvostelijoiden jättämät kommentit. Kommenttien ja ehdotusten avulla opiskelija tekee tarvittavat muutokset/parannukset ja merkitsee työnsä muokatuksi. Myöhemmin opiskelija saa ilmoituksen työn arvioinnin valmistumisesta.
 
 ## Sidosryhmät ja profiilikuvaukset
-Otto Opiskelija
-* Otto on 20-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
+### Otto Opiskelija
+* 22-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
 
-Olli Ohjaaja
+### Ossi Opiskelija
+* 24-vuotias tieto- ja viestintätekniikan opiskelija, 
+
+### Olli Ohjaaja
 * Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
 
 ## Sidosryhmäkuva
@@ -237,28 +242,9 @@ ER-kaavio
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
 ### Dokumentit, standardit ja lähteet
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-
 *Lähteet*
 
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+ID | Lähde | Kuvaus | Linkki
+-- | -- | -- | --
+Id0 | Wikipedia | Vaatimusmäärittely | https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusmäärittely
