@@ -1,17 +1,17 @@
 # Vaatimusmäärittely
 ## Sisällysluettelo
 * [Asiakastarina](#Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#Sidosryhmät ja profiilikuvaukset)
+* [Sidosryhmät ja profiilikuvaukset](#Sidosryhmät-ja-profiilikuvaukset)
 * [Sidosryhmäkuva](#Sidosryhmäkuva)
 * [Asiakaspolku](#Asiakaspolku)
-* [Yleinen käyttötapaus](#Yleinen käyttötapaus)
-* [Toiminnalliset vaatimukset](#Toiminnalliset vaatimukset)
-* [Ei-toiminnalliset vaatimukset](#Ei-toiminnalliset vaatimukset)
-* [Palvelu MockUp](#Palvelu MockUp)
-* [Tärkeimmät ominaisuudet](#Tärkeimmät ominaisuudet)
-* [Julkaisun suunnitelma](#Julkaisun suunnitelma)
-* [Palvelun/ohjelmiston arkkitehtuuri](#Palvelun/ohjelmiston arkkitehtuuri)
-* [Testaus ja laadunvarmistus](#Testaus ja laadunvarmistus)
+* [Yleinen käyttötapaus](#Yleinen-käyttötapaus)
+* [Toiminnalliset vaatimukset](#Toiminnalliset-vaatimukset)
+* [Ei-toiminnalliset vaatimukset](#Ei-toiminnalliset-vaatimukset)
+* [Palvelu MockUp](#Palvelu-MockUp)
+* [Tärkeimmät ominaisuudet](#Tärkeimmät-ominaisuudet)
+* [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
+* [Palvelun/ohjelmiston arkkitehtuuri](#Palvelun/ohjelmiston-arkkitehtuuri)
+* [Testaus ja laadunvarmistus](#Testaus-ja-laadunvarmistus)
 * [Lähteet](#Lähteet)
 
 ## Johdatus
