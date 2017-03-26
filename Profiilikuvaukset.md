@@ -1,4 +1,5 @@
 # Otto Opiskelija
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/Opiskelija.png)
 * 22-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
 * Arvo: Asiakas
 
@@ -10,6 +11,7 @@ Koti täynnä elektroniikkaa. Työkalut löytyvät kaikkiin tarpeisiin.
 
 
 # Ossi Opiskelija
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/Vertainen.png)
 * 24-vuotias tieto- ja viestintätekniikan opiskelija, jolla on opinnäytetyö vasta alkuvaiheissa.
 * Arvo: Asiakas, vertainen
 
