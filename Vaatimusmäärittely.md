@@ -7,12 +7,12 @@
 * [Yleinen käyttötapaus](#yleiset-käyttötapaukset)
 * [Toiminnalliset vaatimukset](#toiminnalliset-vaatimukset)
 * [Ei-toiminnalliset vaatimukset](#ei-toiminnalliset-vaatimukset)
-* [Palvelu MockUp](#palvelu-mockup)
+* [MockUp](#mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#tärkeimmät-ominaisuudet)
 * [Julkaisun suunnitelma](#julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri](#palvelun/ohjelmiston-arkkitehtuuri)
-* [Testaus ja laadunvarmistus](#testaus-ja-laadunvarmistus)
-* [Lähteet](#lähteet)
+* [Testauksen vaatimukset](#testauksen-vaatimukset)
+* [Lähteet](#dokumentit-standardit-ja-lähteet)
 
 ## Johdatus
 ### Palvelukuvaus
@@ -159,7 +159,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
-## Palvelu MockUp-prototyyppi
+## MockUp-prototyyppi
 
 
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
