@@ -1,18 +1,18 @@
 # Vaatimusmäärittely
 ## Sisällysluettelo
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#Sidosryhmät-ja-profiilikuvaukset)
-* [Sidosryhmäkuva](#Sidosryhmäkuva)
-* [Asiakaspolku](#Asiakaspolku)
-* [Yleinen käyttötapaus](#Yleinen-käyttötapaus)
-* [Toiminnalliset vaatimukset](#Toiminnalliset-vaatimukset)
-* [Ei-toiminnalliset vaatimukset](#Ei-toiminnalliset-vaatimukset)
-* [Palvelu MockUp](#Palvelu-MockUp)
-* [Tärkeimmät ominaisuudet](#Tärkeimmät-ominaisuudet)
-* [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
-* [Palvelun/ohjelmiston arkkitehtuuri](#Palvelun/ohjelmiston-arkkitehtuuri)
-* [Testaus ja laadunvarmistus](#Testaus-ja-laadunvarmistus)
-* [Lähteet](#Lähteet)
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-ja-profiilikuvaukset)
+* [Sidosryhmäkuva](#sidosryhmäkuva)
+* [Asiakaspolku](#asiakaspolku)
+* [Yleinen käyttötapaus](#yleinen-käyttötapaus)
+* [Toiminnalliset vaatimukset](#toiminnalliset-vaatimukset)
+* [Ei-toiminnalliset vaatimukset](#ei-toiminnalliset-vaatimukset)
+* [Palvelu MockUp](#palvelu-mockup)
+* [Tärkeimmät ominaisuudet](#tärkeimmät-ominaisuudet)
+* [Julkaisun suunnitelma](#julkaisun-suunnitelma)
+* [Palvelun/ohjelmiston arkkitehtuuri](#palvelun/ohjelmiston-arkkitehtuuri)
+* [Testaus ja laadunvarmistus](#testaus-ja-laadunvarmistus)
+* [Lähteet](#lähteet)
 
 ## Johdatus
 ### Palvelukuvaus
