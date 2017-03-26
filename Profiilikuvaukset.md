@@ -19,8 +19,10 @@ Vertainen
 ### Välineet ja vehkeet:
 Tietotekniikka hallussa. Kaikkea löytyy joka lähtöön.
 
-# Olli Ohjaaja
-* Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
+# Kimmo Koulutusvastaava
+
+# Olli Opettaja
+* Olli on 40-vuotias ohjelmoinnin opettaja jonka on määrä arvostella opiskelijan päättötyö.
 * Arvo: Vaikuttaja
 
 ### Ryhmä/segmentti:
