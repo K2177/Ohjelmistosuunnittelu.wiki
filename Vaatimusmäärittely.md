@@ -56,8 +56,8 @@ TV010|Vaatimus?
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
 ID|Vaatimuksen kuvaus
 --|--
-ETV001|Vaatimus?
-ETV002|Vaatimus?
+ETV001|Tuki kaikille yleisimmille selaimille.
+ETV002|Sähköposti-ilmoitus oleellisille osapuolille tapahtumista.
 ETV003|Vaatimus?
 ETV004|Vaatimus?
 ETV005|Vaatimus?
@@ -65,14 +65,14 @@ ETV005|Vaatimus?
 ### Suorituskyky
 ID|Vaatimuksen kuvaus
 --|--
-SK001|Vaatimus?
-SK002|Vaatimus?
+SK001|Ruuhkanhallinta
+SK002|Kevyt rakenne (vähän raskaita elementtejä)
 
 ### Tietoturva
 ID|Vaatimuksen kuvaus
 --|--
-TT001|Vaatimus?
-TT002|Vaatimus?
+TT001|Salattu yhteys
+TT002|Kaksiosainen todennus
 
 ## MockUp-prototyyppi
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
