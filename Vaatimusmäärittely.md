@@ -224,20 +224,19 @@ ER-kaavio
 
 
 # Testauksen vaatimukset
-
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+ID|Vaatimuksen kuvaus|Kategoria|Vastuullinen
+--|--|--|--
+REQ00x|Vaatimus?|Testattavuus|Kuka vastaa
+REQ00x|Vaatimus?|Testattavuus|Kuka vastaa
+REQ00x|Vaatimus?|Testattavuus|Kuka vastaa
+REQ00x|Vaatimus?|Testattavuus|Kuka vastaa
+REQ00x|Vaatimus?|Testattavuus|Kuka vastaa
 
-### Dokumentit, standardit ja lähteet
+## Dokumentit, standardit ja lähteet
 *Lähteet*
 
-ID | Lähde | Kuvaus | Linkki
--- | -- | -- | --
-Id0 | Wikipedia | Vaatimusmäärittely | https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusmäärittely
+ID|Lähde|Kuvaus|Linkki
+--|--|--|--
+ID0|Wikipedia|Vaatimusmäärittely|https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusmäärittely
