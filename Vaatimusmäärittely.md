@@ -95,12 +95,6 @@ ID|Vaatimuksen kuvaus
 SK001|Vaatimus?
 SK002|Vaatimus?
 
-### Luotettavuus
-ID|Vaatimuksen kuvaus
---|--
-LU001|Vaatimus?
-
-
 ### Tietoturva
 ID|Vaatimuksen kuvaus
 --|--
