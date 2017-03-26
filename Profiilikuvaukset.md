@@ -43,6 +43,7 @@ Kotona pöytätietokone (PC) ja työpaikalla käytettävissä JAMKin kalusto.
 
 
 # Hannu Hakkeri
+* Ulkopuolinen, vihamielinen hakkeri, joka haluaa vain kaataa palveluita ja saada aikaan mahdollisimman paljon tuhoa.
 * Arvo: Uhka
 
 ### Ryhmä/segmentti:
