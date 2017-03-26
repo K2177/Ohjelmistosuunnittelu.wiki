@@ -19,6 +19,7 @@ Vertainen
 ### Välineet:
 Tietotekniikka hallussa. Kaikkea löytyy joka lähtöön.
 
+
 # Kimmo Koulutusvastaava
 * Kimmo on 35-vuotias opettaja, joka on ottanut vastuulleen suuntautumislinjan, jonka opiskelijoita hän ohjaa opintojen päätökseen.
 * Arvo: Vaikuttaja, auktoriteetti
@@ -29,12 +30,23 @@ Mahdollinen asiakas
 ### Välineet:
 Vapaa-ajalla käytettävissä kannettava tietokone ja älypuhelin. Töissä JAMKin resurssit.
 
+
 # Olli Opettaja
 * Olli on 40-vuotias ohjelmoinnin opettaja jonka on määrä arvostella opiskelijan päättötyö.
 * Arvo: Vaikuttaja
 
 ### Ryhmä/segmentti:
 Mahdollinen asiakas
+
+### Välineet:
+Kotona pöytätietokone (PC) ja työpaikalla käytettävissä JAMKin kalusto.
+
+
+# Hannu Hakkeri
+* Arvo: Uhka
+
+### Ryhmä/segmentti:
+Uhka
 
 ### Välineet:
 Kotona pöytätietokone (PC) ja työpaikalla käytettävissä JAMKin kalusto.
