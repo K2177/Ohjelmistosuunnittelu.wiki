@@ -1,8 +1,30 @@
 # Otto Opiskelija
 * 22-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
+* Arvo: Asiakas
+
+### Ryhmä/segmentti:
+Asiakas
+
+### Välineet ja vehkeet:
+Koti täynnä elektroniikkaa. Työkalut löytyvät kaikkiin tarpeisiin.
+
 
 # Ossi Opiskelija
-* 24-vuotias tieto- ja viestintätekniikan opiskelija, 
+* 24-vuotias tieto- ja viestintätekniikan opiskelija, jolla on opinnäytetyö vasta alkuvaiheissa.
+* Arvo: Asiakas, vertainen
+
+### Ryhmä/segmentti:
+Vertainen
+
+### Välineet ja vehkeet:
+Tietotekniikka hallussa. Kaikkea löytyy joka lähtöön.
 
 # Olli Ohjaaja
 * Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
+* Arvo: Vaikuttaja
+
+### Ryhmä/segmentti:
+Mahdollinen asiakas
+
+### Välineet ja vehkeet:
+Kotona pöytätietokone (PC) ja työpaikalla käytettävissä JAMKin kalusto.
