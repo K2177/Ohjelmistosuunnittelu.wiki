@@ -1,16 +1,8 @@
 TTOS0100 Kurssin harjoitustyö HT0
 
 Tämä on harjoitustyön etusivu
-
-
-# XXXX-palvelun vaatimusmäärittely
-
-
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
-
-
-### Tiedot
-* Nimimerkki
-* Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
-* [Linkki vaatimusmäärittelyyn 2](vaatimusmaarittely)
+# Sähköisen opinnäytetyö arviointityökalu-palvelun vaatimusmäärittely
+## Tiedot
+* Github: K2177
+* Versio 1.0
+* [Linkki vaatimusmäärittelyyn](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Vaatimusm%C3%A4%C3%A4rittely)
