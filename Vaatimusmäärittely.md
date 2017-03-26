@@ -30,7 +30,7 @@ Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus saada arvioit
 ![Sidosryhmäkuva](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/Sidosryhmäkuva.png)
 
 ## Asiakaspolku
-Opiskelija sai tilaajalta tehtävän opinnäytetyöstä, jonka tehtyään hän lataa arviointipalveluun. Koulutusvastaava saa tiedon latauksesta ja opinnäytetyö siirtyy arvioitavaksi. Työ saa korjaus- ja parannusehdotuksia. Opiskelija uudistaa opinnäytetyönsä ehdotusten avustamana ja lähettää päivitetyn version arvioitavaksi uudelleen. Arviointi päättyy vasta siinä vaiheessa, kun opinnäytetyö todetaan valmiiksi.
+Opiskelija työstää opinnäytetyön tilaajalle, jonka hän lataa arviointipalveluun. Koulutusvastaava saa tiedon latauksesta ja opinnäytetyö siirtyy arvioitavaksi. Työ saa korjaus- ja parannusehdotuksia. Opiskelija uudistaa opinnäytetyönsä ehdotusten avustamana ja lähettää päivitetyn version arvioitavaksi uudelleen. Arviointi päättyy vasta siinä vaiheessa, kun opinnäytetyö todetaan valmiiksi.
 
 ![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/Asiakaspolku.png)
 
