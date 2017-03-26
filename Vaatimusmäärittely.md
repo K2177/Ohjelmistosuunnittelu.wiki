@@ -26,14 +26,7 @@ Teo Häkkinen, K2177.
 Opiskelija on työstänyt opinnäytetyönsä ja se olisi tarkoitus saada arvioitua. Opiskelija kirjautuu arviointisovellukseen ja palauttaa opinnäytetyönsä. Parin päivän kuluttua opiskelija saa sähköpostia, jossa todetaan työssä olevan hieman korjattavaa. Opiskelija kirjautuu jälleen sovellukseen ja tarkastaa palautetusta työstä arvostelijoiden jättämät kommentit. Kommenttien ja ehdotusten avulla opiskelija tekee tarvittavat muutokset/parannukset ja merkitsee työnsä muokatuksi. Myöhemmin opiskelija saa ilmoituksen työn arvioinnin valmistumisesta.
 
 ## Sidosryhmät ja profiilikuvaukset
-### Otto Opiskelija
-* 22-vuotias tieto- ja viestintätekniikan opiskelija, joka on juuri saanut opinnäytetyönsä ensimmäisen version valmiiksi.
-
-### Ossi Opiskelija
-* 24-vuotias tieto- ja viestintätekniikan opiskelija, 
-
-### Olli Ohjaaja
-* Olli on 40-vuotias ohjelmoinnin opettaja joka auttaa opiskelijaa päättötyönsä viimeistelyssä.
+https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Profiilikuvaukset
 
 ## Sidosryhmäkuva
 ![Sidosryhmäkuva](https://github.com/K2177/Ohjelmistosuunnittelu/blob/master/Images/Untitled%20Diagram.png)
