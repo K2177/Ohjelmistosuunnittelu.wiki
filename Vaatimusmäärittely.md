@@ -41,16 +41,16 @@ Opiskelija työstää opinnäytetyön tilaajalle, jonka hän lataa arviointipalv
 ## Palveluun liittyvät toiminnalliset vaatimukset
 ID|Vaatimuksen kuvaus
 --|--
-TV001|Vaatimus?
-TV002|Vaatimus?
-TV003|Vaatimus?
-TV004|Vaatimus?
-TV005|Vaatimus?
-TV006|Vaatimus?
-TV007|Vaatimus?
-TV008|Vaatimus?
-TV009|Vaatimus?
-TV010|Vaatimus?
+TV001|Sovelluksen tulee ilmoittaa kuittauksesta.
+TV002|Sovelluksen tulee ilmoittaa jos jokin ei tapahdu määräajassa.
+TV003|Sovelluksen tulee hyväksyä opiskelijalta tiedostoina vain dokumentteja.
+TV004|Opinnäytetyö pitää pystyä päivittämään/poistamaan.
+TV005|Opinnäytetyö pitää olla luettavissa ilman erillisiä sovelluksia.
+TV006|Opiskelijan tulee antaa vertaisarvioijan tiedot.
+TV007|Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot.
+TV008|Opiskelijan pitää pystyä muuttamaan vertaisarvioijan tietoja.
+TV009|Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja.
+TV010|
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
@@ -58,15 +58,15 @@ ID|Vaatimuksen kuvaus
 --|--
 ETV001|Tuki kaikille yleisimmille selaimille.
 ETV002|Sähköposti-ilmoitus oleellisille osapuolille tapahtumista.
-ETV003|Vaatimus?
-ETV004|Vaatimus?
-ETV005|Vaatimus?
+ETV003|Tietokannan varmuuskopiointi
+ETV004|Sovelluksen pitää päästä JAMKin tietokantaan.
+ETV005|Arvioinnin päätyttyä tiedot siirretään arkistoon.
 
 ### Suorituskyky
 ID|Vaatimuksen kuvaus
 --|--
 SK001|Ruuhkanhallinta
-SK002|Kevyt rakenne (vähän raskaita elementtejä)
+SK002|Kevyt rakenne (vähän raskaita elementtejä, ei turhia animaatioita)
 
 ### Tietoturva
 ID|Vaatimuksen kuvaus
