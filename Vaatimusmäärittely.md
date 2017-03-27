@@ -76,7 +76,8 @@ TT002|Kaksiosainen todennus
 
 ## MockUp-prototyyppi
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
-[](https://www.fluidui.com/editor/live/livePreview/cF84c3gwTlNKYkt0Qlp1RjBTenR6MTNDTzhXZHc3aURUNQ)
+
+[MockUp](https://www.fluidui.com/editor/live/livePreview/cF84c3gwTlNKYkt0Qlp1RjBTenR6MTNDTzhXZHc3aURUNQ)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet
