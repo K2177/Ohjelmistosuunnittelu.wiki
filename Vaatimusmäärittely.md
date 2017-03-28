@@ -104,6 +104,6 @@ SK001|Vaatimus?|Suorituskyky
 ## Dokumentit, standardit ja lähteet
 *Lähteet*
 
-ID|Lähde|Kuvaus|Linkki
---|--|--|--
-ID0|Wikipedia|Vaatimusmäärittely|https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusmäärittely
+Lähde|Kuvaus|Linkki
+--|--|--
+Wikipedia|Vaatimusmäärittely|https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusmäärittely
