@@ -36,7 +36,11 @@ Opiskelija työstää opinnäytetyön tilaajalle, jonka hän lataa arviointipalv
 
 
 ## Yleiset käyttötapaukset
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/1.versio.png)
+[Käyttötapaus 1](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Käyttötapaus-1)
 
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/Arviointi.png)
+[Käyttötapaus 2](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Käyttötapaus-2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset
 ID|Vaatimuksen kuvaus
