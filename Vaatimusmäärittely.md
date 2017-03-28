@@ -57,7 +57,7 @@ TV006|Opiskelijan tulee antaa vertaisarvioijan tiedot.
 TV007|Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot.
 TV008|Opiskelijan pitää pystyä muuttamaan vertaisarvioijan tietoja.
 TV009|Koulutusvastaavan pitää pystyä muokkaamaan arvioijien tietoja.
-TV010|
+TV010|Arvosanojen keskiarvo käyttäjälle kahden desimaalin tarkkuudella
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset
@@ -85,6 +85,9 @@ TT002|Kaksiosainen todennus
 ![Fluid UI](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/fluid_logo.png)
 
 [MockUp](https://www.fluidui.com/editor/live/livePreview/cF84c3gwTlNKYkt0Qlp1RjBTenR6MTNDTzhXZHc3aURUNQ)
+
+## TouchPoint
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/TouchPoint.png)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet
