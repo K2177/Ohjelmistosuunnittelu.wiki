@@ -16,7 +16,7 @@ Opiskelija tunnistautuu palveluun ja lähettää ensimmäisen version opinnäyte
 * Arvostelija kuittaa saaneensa opinnäytetyön arvosteluun.
 ### Poikkeukset
 * Opinnäytetyön lähettämisen aikana tapahtuu virhe, (tiedonsiirto/vääränlainen tiedostotyyppi) järjestelmä ilmoittaa virheestä ja pyytää yrittämään uudelleen.
-* Kuitatessa tulee virhe (oletettavasti yhteysvirhe), tulee ilmoitus virheestä ja pyytää kuittaamaan uudelleen.
+* Kuitatessa tulee virhe (oletettavasti yhteysvirhe), tulee ilmoitus virheestä ja kehottaa/pyytää kuittaamaan uudelleen.
 
 ### Lopputulos
 Opinnäytetyön arvosteluprosessi on alkanut.
