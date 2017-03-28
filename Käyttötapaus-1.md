@@ -2,7 +2,7 @@ Opiskelija palauttaa opinnäytetyön ensimmäisen version.
 
 ![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/UseCase1.png)
 
-Laatija Teo Häkkinen
+Laatija: Teo Häkkinen
 
 Käyttäjäroolit:
 * Opiskelija - Luku- ja kirjoitusoikeudet.
