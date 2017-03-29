@@ -4,5 +4,5 @@ Tämä on harjoitustyön etusivu
 # Opinnäytetyön arviointipalvelun vaatimusmäärittely
 ### Tiedot
 * Github: K2177
-* Versio 1.0
+* Versio 0.1WIP
 * [Linkki vaatimusmäärittelyyn](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Vaatimusm%C3%A4%C3%A4rittely)
