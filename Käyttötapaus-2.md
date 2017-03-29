@@ -1,29 +1,20 @@
-# KÄYTTÖTAPAUS
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä.
+Opinnäytetyön arviointi.
 
-## Kuva
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+![](https://raw.githubusercontent.com/K2177/Ohjelmistosuunnittelu/master/Images/UseCase2.png)
 
-
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
-
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
-
+Laatija: Teo Häkkinen
+### Käyttäjäroolit
+* Vertaisarvioija - Lukuoikeudet.
+* Arvostelijat - Luku- ja kirjoitusoikeudet.
 ### Esitiedot/ehdot	
-
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+Opiskelija on palauttanut korjatun opinnäytetyönsä ja todetaan, ettei korjauksia tarvita enempää. Vertaisarvioija sekä opettaja-arvostelijat lukevat opinnäytetyön ja antavat arvosanansa.
 
 ### Käyttötapauksen kuvaus
+1. Arvostelija/vertainen lukee opinnäytetyön ja antaa arvosanan.
+1. Järjestelmä kirjaa arvosanan ja lisää sen tietokantaan keskiarvon laskemista varten.
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+### Poikkeukset
+* Arvosanaa annettaessa tapahtuu virhe. (oletettavasti yhteysvirhe) Järjestelmä ilmoittaa, että arvosanaa ei kirjattu ja kehottaa/pyytää yrittämään uudelleen.
 
 ### Lopputulos
-Kuvataan mikä on käyttötapauksen lopputulos
+Opinnäytetyö arvostellaan ja arvosana kirjataan tietokantaan/järjestelmään.
