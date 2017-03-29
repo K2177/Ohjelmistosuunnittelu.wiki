@@ -11,9 +11,9 @@ Käyttäjäroolit:
 Opiskelija tunnistautuu palveluun ja lähettää ensimmäisen version opinnäytetyöstään sovellukseen. Arvostelija saa ilmoituksen palautuksesta ja arvostelee opinnäytetyön.
 
 ### Käyttötapauksen kuvaus
-* Opiskelija lähettää opinnäytetyönsä sovellukseen.
-* Sovellus ilmoittaa arvostelijalle opinnäytetyön saapumisesta arvosteltavaksi.
-* Arvostelija kuittaa saaneensa opinnäytetyön arvosteluun.
+1. Opiskelija lähettää opinnäytetyönsä sovellukseen.
+2. Sovellus ilmoittaa arvostelijalle opinnäytetyön saapumisesta arvosteltavaksi.
+3. Arvostelija kuittaa saaneensa opinnäytetyön arvosteluun.
 ### Poikkeukset
 * Opinnäytetyön lähettämisen aikana tapahtuu virhe, (tiedonsiirto/vääränlainen tiedostotyyppi) järjestelmä ilmoittaa virheestä ja pyytää yrittämään uudelleen.
 * Kuitatessa tulee virhe (oletettavasti yhteysvirhe), tulee ilmoitus virheestä ja kehottaa/pyytää kuittaamaan uudelleen.
