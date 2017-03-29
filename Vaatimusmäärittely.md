@@ -91,18 +91,19 @@ TT002|Kaksiosainen todennus
 
 
 ## Tärkeimmät tunnistetut ominaisuudet
-
+* [Ominaisuus 1](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-1)
+* [Ominaisuus 2](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-2)
+* [Ominaisuus 3](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-3)
 
 ## Testauksen vaatimukset
 ### Testattavuus
-
 ID|Vaatimuksen kuvaus|Kategoria
 --|--|--
-TV001|Vaatimus?|Toiminnallinen vaatimus
-TV002|Vaatimus?|Toiminnallinen vaatimus
-TV003|Vaatimus?|Toiminnallinen vaatimus
-ETV001|Vaatimus?|Ei toiminnallinen vaatimus
-SK001|Vaatimus?|Suorituskyky
+TV001|[Testi 1](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-1)|Toiminnallinen vaatimus
+TV002|[Testi 2](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-2)|Toiminnallinen vaatimus
+TV003|[Testi 3](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-3)|Toiminnallinen vaatimus
+ETV001|[Testi 4](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-4)|Ei toiminnallinen vaatimus
+SK001|[Testi 5](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-5)|Suorituskyky
 
 ## Dokumentit, standardit ja lähteet
 *Lähteet*
