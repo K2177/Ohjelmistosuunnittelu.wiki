@@ -99,9 +99,9 @@ TT002|Kaksiosainen todennus
 ### Testattavuus
 ID|Vaatimuksen kuvaus|Kategoria
 --|--|--
-TV004|[Opinnäytetyön poistaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-1)|Toiminnallinen vaatimus
-TV008|[Tietojen muuttaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-2)|Toiminnallinen vaatimus
-TV001|[Kuittaaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-3)|Toiminnallinen vaatimus
+TV001|[Kuittaaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-1)|Toiminnallinen vaatimus
+TV004|[Opinnäytetyön poistaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-2)|Toiminnallinen vaatimus
+TV008|[Tietojen muuttaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-3)|Toiminnallinen vaatimus
 ETV001|[Selaimet](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-4)|Ei toiminnallinen vaatimus
 SK001|[Ruuhkanhallinta](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-5)|Suorituskyky
 
