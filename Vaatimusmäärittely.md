@@ -99,11 +99,11 @@ TT002|Kaksiosainen todennus
 ### Testattavuus
 ID|Vaatimuksen kuvaus|Kategoria
 --|--|--
-TV001|[Testi 1](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-1)|Toiminnallinen vaatimus
-TV002|[Testi 2](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-2)|Toiminnallinen vaatimus
-TV003|[Testi 3](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-3)|Toiminnallinen vaatimus
-ETV001|[Testi 4](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-4)|Ei toiminnallinen vaatimus
-SK001|[Testi 5](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-5)|Suorituskyky
+TV001|[Opinnäytetyön poistaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-1)|Toiminnallinen vaatimus
+TV002|[Tietojen muuttaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-2)|Toiminnallinen vaatimus
+TV003|[Kuittaaminen](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-3)|Toiminnallinen vaatimus
+ETV001|[Selaimet](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-4)|Ei toiminnallinen vaatimus
+SK001|[Ruuhkanhallinta](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Testitapaus-5)|Suorituskyky
 
 ## Dokumentit, standardit ja lähteet
 *Lähteet*
