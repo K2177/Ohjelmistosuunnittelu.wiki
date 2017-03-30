@@ -4,7 +4,7 @@
 ### Päivityshistoria
 * Versio 1.0 - 30.3.2017 - Testitapaus luotu
 ### Testin kuvaus
-Toimiiko opiskelijan opinnäytetyön poisto-ominaisuus.
+Testataan, että toimiiko opiskelijan opinnäytetyön poisto-ominaisuus.
 ### Lähde testille
 Opiskelija on saattanut lähettää väärän dokumentin tai haluaa poistaa lähettämänsä opinnäytetyön muusta syystä. Tiedosto olisi siis hyvä saada järjestelmästä poistettua uutta lähetystä varten.
 ### Testin tavoite
