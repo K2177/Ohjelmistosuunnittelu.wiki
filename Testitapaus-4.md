@@ -18,7 +18,7 @@ Askel ja odotettu tulos
 3. Selataan palvelun eri näkymiä ja suoritetaan eri toimintoja.
 4. Kirjaudutaan ulos.
 ### Huomioitava testin aikana
-Vakaa nettiyhteys.
+* Nettiyhteyden vakaus.
 ### Testin lopputilanne
 Sovellus toimii kaikilla selaimilla.
 ### Testin "tuomio"/tulos:
