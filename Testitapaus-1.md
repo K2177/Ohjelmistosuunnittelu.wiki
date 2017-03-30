@@ -5,6 +5,8 @@
 * Versio 1.0 - 30.3.2017 - Testitapaus luotu
 ### Testin kuvaus
 Testataan ilmoittaako sovellus kuittauksesta.
+### Lähde testille
+Kuittauksesta saatava ilmoitus tärkeä tiedonkulun kannalta.
 ### Testin tavoite
 Sovellus ilmoittaa toisen osapuolen kuittauksesta.
 ### Alkutilanne: 
