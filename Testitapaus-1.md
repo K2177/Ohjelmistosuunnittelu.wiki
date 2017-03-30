@@ -4,19 +4,17 @@
 ### Päivityshistoria
 * Versio 1.0 - 30.3.2017 - Testitapaus luotu
 ### Testin kuvaus
-Toimiiko opiskelijan opinnäytetyön poisto-ominaisuus.
-### Lähde testille
-Opiskelija on saattanut lähettää väärän dokumentin tai haluaa poistaa lähettämänsä opinnäytetyön muusta syystä. Tiedosto olisi siis hyvä saada järjestelmästä poistettua uutta lähetystä varten.
+Ilmoittaako sovellus kuittauksesta.
 ### Testin tavoite
-Opiskelija saa opinnäytetyönsä poistettua.
+Sovellus ilmoittaa toisen osapuolen kuittauksesta.
 ### Alkutilanne: 
-Opiskelijalla on järjestelmässä dokumenttitiedosto.
+Opiskelija on lähettänyt järjestelmään opinnäytetyön ensimmäisen version.
 ### Testiaskeleet
 Askel + odotettu tulos
-1. Poistetaan tiedosto. Tiedosto poistuu järjestelmästä.
-2. Lähetetään uusi dokumentti. Järjestelmä näyttää uuden eikä vanhaa.
+1. Arvostelija 1 kuittaa ensimmäisen version tehdyksi.
+2. Opiskelija saa kuittauksesta ilmoituksen.
 ### Testin lopputilanne
-Vanha opinnäytetyö on poistettu ja uusi on luettavissa/arvioitavissa.
+Opiskelija on saanut kuittauksesta ilmoituksen.
 ### Testin "tuomio"/tulos:
-* PASS: Vanha opinnäytetyö poissa ja tilalle saatu uusi.
-* FAIL: Vanha opinnäytetyö edelleen järjestelmässä.
+* PASS: Sovellus ilmoittaa kuittauksesta.
+* FAIL: Sovellus ei ilmoita kuittauksesta, tai ilmoittamisessa on viivettä.
