@@ -91,9 +91,9 @@ TT002|Kaksiosainen todennus
 
 
 ## Tärkeimmät tunnistetut ominaisuudet
-* [Ominaisuus 1](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-1)
-* [Ominaisuus 2](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-2)
-* [Ominaisuus 3](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-3)
+* [Ilmoitus määräajasta](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-1)
+* [Ensimmäinen tarkastus](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-2)
+* [Arvostelu](https://github.com/K2177/Ohjelmistosuunnittelu/wiki/Ominaisuus-3)
 
 ## Testauksen vaatimukset
 ### Testattavuus
