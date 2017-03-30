@@ -4,7 +4,7 @@
 ### Päivityshistoria
 * Versio 1.0 - 30.3.2017 - Testitapaus luotu
 ### Testin kuvaus
-Ilmoittaako sovellus kuittauksesta.
+Testataan ilmoittaako sovellus kuittauksesta.
 ### Testin tavoite
 Sovellus ilmoittaa toisen osapuolen kuittauksesta.
 ### Alkutilanne: 
