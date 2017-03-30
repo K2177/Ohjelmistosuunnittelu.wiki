@@ -2,7 +2,7 @@
 * Testitapauksen suunnittelija: Teo Häkkinen
 * Luontipvm : 30.3.2017
 ### Päivityshistoria
-* versio 1.0 - 30.3.2017 - Testitapaus luotu
+* Versio 1.0 - 30.3.2017 - Testitapaus luotu
 ### Testin kuvaus
 Testataan, että opiskelija voi muokata vertaisarvioijan tietoja.
 ### Testin tavoite
